@@ -1,0 +1,10 @@
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\bin\Debug\Игра жизнь.exe.config
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\bin\Debug\Игра жизнь.exe
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\bin\Debug\Игра жизнь.pdb
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра жизнь.csproj.AssemblyReference.cache
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра_жизнь.Form1.resources
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра_жизнь.Properties.Resources.resources
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра жизнь.csproj.GenerateResource.cache
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра жизнь.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра жизнь.exe
+C:\Users\User\Documents\вваплоловпрлоорлео\Игра жизнь\Игра жизнь\obj\Debug\Игра жизнь.pdb
